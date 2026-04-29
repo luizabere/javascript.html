@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, intial-scale =1">
+        <title>Javascript</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            let total = 0;
+            let input = 0;
+            while (input !== -1) {
+                input = parseFloat(prompt("Masukkan angka (input -1 jika ingin berhenti):"));
+                if (input !== -1) {
+                    total += input;
+                }
+            }
+            console.log("Jumlah total angka yang diinput adalah: " + total);
+            </script>
+    </body>
+</html>

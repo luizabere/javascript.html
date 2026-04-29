@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, intial-scale =1">
+        <title>Javascript</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+        const electricType = ["pikachu", "raichu", "elekid"];
+        const waterType = ["squirtle", "lapras", "greninja"];
+        const inputPokemon = ["pikachu", "squirtle", "greninja"];
+
+        let listElectric = "list of electric : ";
+        let listWater = "list of water : ";
+
+        for (let i = 0; i < inputPokemon.length; i++) {
+            let pokemon = inputPokemon[i];
+
+            if (electricType.includes(pokemon)) {
+                listElectric += pokemon + ", ";
+            } else if (waterType.includes(pokemon)) {
+                listWater += pokemon + ", ";
+            }
+        }
+                
+        console.log(listElectric);
+        console.log(listWater);
+        </script>
+    </body>
+</html>

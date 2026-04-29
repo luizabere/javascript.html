@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Javascript</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+<body>
+    <br/>
+    <div class="w3-container">
+        <div class="w3-card-4 w3-padding" style="max-width:500px; margin:auto;">
+            <h2 class="w3-center">Create Account</h2>
+            
+            <div class="w3-row-padding">
+                <div class="w3-half">
+                    <label>First Name</label>
+                    <input class="w3-input w3-border" id="fname" type="text">
+                </div>
+                <div class="w3-half">
+                    <label>Last Name</label>
+                    <input class="w3-input w3-border" id="lname" type="text">
+                </div>
+            </div>
+
+            <p class="w3-padding">
+                <label>Country</label>
+                <select class="w3-select w3-border" id="country">
+                    <option value="disabled selected">Choose your country</option>
+                    <option value="Indonesia">Indonesia</option>
+                    <option value="Thailand">Thailand</option>
+                    <option value="Vietnam">Vietnam</option>
+                    <option value="Indonesia">China</option>
+                    <option value="Thailand">India</option>
+                    <option value="Vietnam">Malaysia</option>
+                    <option value="Indonesia">Australia</option>
+                    <option value="Thailand">Finland</option>
+                    <option value="Vietnam">Laos</option>
+                </select>
+            </p>
+
+            <p class="w3-padding">
+                <label>Email Address</label>
+                <input class="w3-input w3-border" id="email" type="email">
+            </p>
+
+            <p class="w3-padding">
+                <label>Phone Number</label>
+                <input class="w3-input w3-border" id="phone" type="text">
+            </p>
+
+            <div class="w3-row-padding">
+                <div class="w3-half">
+                    <label>Password</label>
+                    <input class="w3-input w3-border" id="pass" type="password">
+                </div>
+                <div class="w3-half">
+                    <label>Confirm Password</label>
+                    <input class="w3-input w3-border" id="cpass" type="password">
+                </div>
+            </div>
+
+            <p class="w3-padding">
+                <input class="w3-check" type="checkbox" id="terms">
+                <label>Terms and Condition</label>
+            </p>
+
+            <p class="w3-center">
+                <button class="w3-button w3-blue w3-round" onclick="enter()">Create</button>
+            </p>
+        </div>
+    </div>
+
+    <div class="w3-container w3-margin-top">
+        <div class="w3-panel w3-light-grey w3-padding" style="max-width:500px; margin:auto;">
+            <p id="result"></p>
+            <p id="passStatus" class="w3-text w3-bold"></p>
+        </div>
+    </div>
+
+    <script>
+        function enter(){
+            var fname = document.getElementById("fname").value;
+            var lname = document.getElementById("lname").value;
+            var country = document.getElementById("country").value;
+            var email = document.getElementById("email").value;
+            var phone = document.getElementById("phone").value;
+            var pass = document.getElementById("pass").value;
+            var cpass = document.getElementById("cpass").value;
+            
+            var dataOutput = "<b>Data User:</b><br/>" + 
+                             "Nama: " + fname + " " + lname + "<br/>" +
+                             "Negara: " + country + "<br/>" +
+                             "Email: " + email + "<br/>" +
+                             "Phone: " + phone;
+            
+            document.getElementById("result").innerHTML = dataOutput;
+
+            if (pass === cpass && pass !== "") {
+                document.getElementById("passStatus").innerHTML = "Keterangan: Password sama dengan Confirm Password";
+                document.getElementById("passStatus").style.color = "green";
+            } else {
+                document.getElementById("passStatus").innerHTML = "Keterangan: Password tidak sama dengan Confirm Password";
+                document.getElementById("passStatus").style.color = "red";
+            }
+        }
+    </script>
+</body>
+</html>
